@@ -7,7 +7,8 @@
       "processName": "Twelve Data API Proxy",
       "notes": "Twelve Data API Proxy",
       "createdDate": "2026-12-09T17:17:43Z",
-      "branchId": "Qjo1NjM4ODY"
+      "branchId": "Qjo1NjM4ODY",
+      "automatedTestId": "ddd01372-5a25-43bc-a0e6-a5f635de1533"
     }
   ]
 }
