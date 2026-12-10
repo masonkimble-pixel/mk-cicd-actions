@@ -3,10 +3,10 @@
     {
       "componentId": "7c622e53-8d4c-4334-9927-76b7988577fc",
       "componentType": "webservice.external",
-      "packageVersion": "2.0",
+      "packageVersion": "3.0",
       "processName": "Twelve Data API Proxy",
       "notes": "Twelve Data API Proxy",
-      "createdDate": "2026-12-09T19:45:32Z",
+      "createdDate": "2026-12-10T20:44:48Z",
       "branchId": "Qjo1NjM4ODY",
       "automatedTestId": "ddd01372-5a25-43bc-a0e6-a5f635de1533"
     }
